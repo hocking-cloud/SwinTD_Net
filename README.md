@@ -40,4 +40,32 @@ For example, we test the Swinir2 set:
 
 Python swintest.py --MODEL(model name)
 
+
+
+
+If you find our work helpful in your research, please consider citing it. We appreciate your support！😊
+
+
+
+@article{SwinTD_Net,
+
+  title={Physical-priors-guided DehazeFormer},
+  
+  author={Zhou, Hao and Chen, Zekai and Liu, Yun and Sheng, Yongpan and Ren, Wenqi and Xiong, Hailing},
+  
+  journal={Knowledge-Based Systems},
+  
+  volume={266},
+  
+  pages={110410},
+  
+  year={2023},
+  
+  publisher={Elsevier}
+  
+}
+
+
+
+
 If you have questions, you can contact us (chenzekai451236@163.com) and we will reply when we are free.
